@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bab 01 - perayaan pertama, perjalanan dimulai.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- background -->
+    <div class="video-background">
+        <video autoplay loop muted playsinline id="bg-video">
+            <source src="assets/water.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="overlay"></div>
+    <div class="overlay"></div>
+
+    <audio id="bgm">
+        <source src="assets/lagu.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- scene 1: amplop -->
+    <section id="envelope-scene" class="scene active">
+        <div class="envelope-wrapper" onclick="openEnvelope()">
+            
+            <img src="assets/envelope.png" alt="amplop" class="envelope-image">
+        
+            
+        </div>
+    </section>
+
+    <!-- scene 2: surat & foto slideshow -->
+    <section id="letter-scene" class="scene">
+        <div class="container">
+            
+            <div class="paper">
+                <span id="typed-text"></span><span class="cursor">&nbsp;</span>
+            </div>
+
+            <div class="slideshow-container">
+                <img class="slide active" src="assets/foto1.jpg" alt="Foto 1">
+                <img class="slide" src="assets/foto2.jpg" alt="Foto 2">
+                <img class="slide" src="assets/foto3.jpg" alt="Foto 3">
+                <img class="slide" src="assets/foto4.jpg" alt="Foto 4">
+                <img class="slide" src="assets/foto5.jpg" alt="Foto 5">
+                <img class="slide" src="assets/foto6.jpg" alt="Foto 6">
+                <img class="slide" src="assets/foto7.jpg" alt="Foto 7">
+            </div>
+
+            <button class="btn" onclick="showTicket()">click me, pwease</button>
+            
+        </div>
+    </section>
+
+    <!-- scene 3: tiket pool date -->
+    <section id="ticket-scene" class="scene">
+        <div class="container">
+            <div class="ticket">
+                <h2>🎟️ EXCLUSIVE TICKET 🎟️</h2>
+                <p><strong>One Free Pool Date!</strong></p>
+                <p>Valid for: Shaz & Pie</p>
+            </div>
+
+            <p style="color: white; font-size: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">MAWWW KANNNN?</p>
+            <div class="response-buttons">
+                <button class="btn" onclick="handleResponse('mau')">maww</button>
+                <button class="btn" onclick="handleResponse('MAUUUU')">MAWWWWWWWW</button>
+            </div>
+
+            <div id="response-message" class="hidden"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
